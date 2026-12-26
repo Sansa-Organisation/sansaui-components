@@ -1,0 +1,8 @@
+{
+  "$schema": "https://sansaui.my/schema/sansaui.json",
+  "influence": "sansa",
+  "palette": "grove",
+  "style": "css",
+  "componentsDir": "src/components/sansaui",
+  "css": "src/index.css"
+}
