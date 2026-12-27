@@ -1,6 +1,6 @@
 # SansaUI components
 
-React components in eight design languages. This is the free core: 117 components, MIT licensed, and the code is yours to change.
+React components in eight design languages. This is the free core: 118 components, MIT licensed, and the code is yours to change.
 
 ![The same form in eight design languages](media/looks.gif)
 

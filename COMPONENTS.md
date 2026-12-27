@@ -1,6 +1,6 @@
 # Components
 
-117 components, all free. Each name leads to its page, with a live example and every prop.
+118 components, all free. Each name leads to its page, with a live example and every prop.
 
 | Component | What it does | Add it |
 | --- | --- | --- |
@@ -34,6 +34,7 @@
 | [Cookie notice](https://sansaui.my/docs/components/consent) | Asks which optional cookies the person allows: accept all, reject all, or choose by category. | `npx sansaui add consent` |
 | [Copy button](https://sansaui.my/docs/components/copybutton) | Copies a value, such as an API key or a command, and confirms it in place. | `npx sansaui add copybutton` |
 | [Countdown](https://sansaui.my/docs/components/countdown) | Time left until a moment: a launch, a sale's end, a maintenance window. | `npx sansaui add countdown` |
+| [Creator page](https://sansaui.my/docs/components/creatorpage) | A creator's own page, and the media kit in one: what they make, their films, what it costs and who they worked with. | `npx sansaui add creatorpage` |
 | [Data grid](https://sansaui.my/docs/components/datagrid) | Records you work in cell by cell: move with the arrow keys, resize columns, keep the first column in view, select rows, and edit cells in place. | `npx sansaui add datagrid` |
 | [Date picker](https://sansaui.my/docs/components/datepicker) | Picks a day, or a range of days, by typing it or choosing it from a calendar. | `npx sansaui add datepicker` |
 | [Dialog](https://sansaui.my/docs/components/dialog) | Asks for a decision or a short task, on top of the page, until the person answers. | `npx sansaui add dialog` |
